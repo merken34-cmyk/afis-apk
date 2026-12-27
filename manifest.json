@@ -1,23 +1,24 @@
 {
+  "id": "./",
   "name": "Afiş duvarı",
-  "short_name": "Afişler",
-  "description": "İzlediğin filmlerin afişlerini eşit boyutlu bir ızgarada düzenle.",
+  "short_name": "Afiş duvarı",
+  "description": "Film afişlerini ekleyip düzenleyebileceğiniz kişisel afiş duvarınız.",
   "lang": "tr",
-  "start_url": "index.html",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait-primary",
+  "orientation": "portrait",
   "background_color": "#121110",
   "theme_color": "#121110",
   "icons": [
     {
-      "src": "icon-192.png",
+      "src": "./icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon-512.png",
+      "src": "./icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
